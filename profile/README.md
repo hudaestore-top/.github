@@ -1,86 +1,90 @@
 <div align="center">
 
-<img src="../assets/huda-estore-logo.svg" width="200" alt="HUDA e-STORE logo"/>
+<img src="../assets/banner.svg" width="100%" alt="HUDA e-STORE .top — Luxury Gaming Top-Up Store"/>
 
-# HUDA e-STORE (.top)
+<img src="../assets/huda-estore-logo.svg" width="220" alt="HUDA e-STORE logo"/>
 
-### Gaming Top-Up Store in Bangladesh — Second Store
+# ✦ HUDA e-STORE — hudaestore.top ✦
 
-**eFootball Coins, Free Fire Diamonds, PUBG UC, gift cards & subscriptions — with secure delivery-info flow and Telegram Verify.**
+### Obsidian Black × Champagne Gold · Premium-Plus Gaming Store
 
-[![Website](https://img.shields.io/badge/Website-hudaestore.top-f5c518?style=for-the-badge)](https://hudaestore.top)
-[![Telegram](https://img.shields.io/badge/Telegram-Bot-229ED9?style=for-the-badge)](https://t.me/HUDAeSTORE_PaymentBot)
-[![Location](https://img.shields.io/badge/Dhaka-Bangladesh-16a34a?style=for-the-badge)](https://hudaestore.top)
+**Bangladesh's luxury gaming top-up destination — fast delivery, secure checkout, trusted service.**
 
-*Play More, Pay Less — Trusted Digital Store in Bangladesh.*
+[![Shop Now](https://img.shields.io/badge/🛒_Shop_Now-hudaestore.top-D4AF37?style=for-the-badge&labelColor=0B0B12)](https://hudaestore.top)
+[![Verified Domain](https://img.shields.io/badge/Domain-Verified-D4AF37?style=for-the-badge&labelColor=0B0B12)](https://hudaestore.top)
 
 </div>
 
 ---
 
-## 🎮 What is hudaestore.top?
+## 👑 The Store
 
-[hudaestore.top](https://hudaestore.top) is the second HUDA e-STORE shop — a fast Laravel-based gaming top-up store for Bangladesh. Same trusted products as the main store: **eFootball Promo/Android/iOS Coins**, Player Packs, Starter Sets, **Free Fire Diamonds**, **PUBG UC**, gift cards, vouchers and subscriptions, paid with **bKash, Nagad, Rocket or Upay** through HudaPay automatic verification.
+HUDA e-STORE (.top) is a Bangladesh online gaming top-up store. Players buy game currency, packs, gift cards and subscriptions, pay with local payment methods at checkout, and receive delivery fast — with account details collected only **after payment** through a secure delivery page.
 
-> **Keywords:** eFootball promo coin price BD · eFootball coin top up Bangladesh · Free Fire diamond BD · PUBG UC top up · bKash coin buy
+## 🎮 Categories
 
-## 🛍️ Categories
-
-| Category | Products |
+| Category | What you get |
 |---|---|
-| ⚽ eFootball | Promo Coins, Android/iOS Coins, Player & Manager Packs, Starter Sets |
-| 🔥 Free Fire | Diamonds and memberships |
-| 🎯 PUBG | UC top-up |
-| 🎁 Gift Cards | PlayStation, Xbox, Steam, Google Play, UniPin |
-| 📺 Subscriptions | Netflix, Spotify, YouTube Premium, Telegram Premium |
-| 🛠️ Digital Services | Software, VPN, SMM and more |
+| ⚽ eFootball Coins | Promo coins, Android & iOS coins |
+| 🎁 eFootball Packs | Player packs, special packs, manager packs, starter sets |
+| 🔥 Free Fire | Diamonds top-up |
+| 🎯 PUBG Mobile | UC top-up |
+| 🕹️ Mobile & PC Top-Up | Popular games and platforms |
+| 💳 Gift Cards & Vouchers | PlayStation, Xbox, Steam and more |
+| 📺 Subscriptions | Netflix, Spotify, YouTube, Telegram and more |
+| 🛠️ Software & VPN | Digital tools and services |
 
-## 🔐 Secure Delivery Info — পেমেন্টের পর নিরাপদ তথ্য
+## 💎 eFootball Promo Coins
 
-On this store you **never give your game password before payment**:
+| Pack | Price |
+|---|---:|
+| 500 Promo Coins | ৳310 |
+| 1500 Promo Coins | ৳1,050 |
+| 4500 Promo Coins | ৳2,950 |
+| 6500 Promo Coins | ৳4,250 |
+| 7000 Promo Coins | ৳4,450 |
 
-1. Order with only device, login method and WhatsApp number
-2. Pay with bKash / Nagad / Rocket / Upay
-3. After payment, a token-secured page collects your Konami ID/Gmail and password
-4. Details are encrypted, used only for delivery, and **deleted automatically when delivered**
+## 🔐 Secure Delivery Info
+
+Your account stays safe by design:
+
+1. **Before payment** we ask only device, login method, server country and WhatsApp — never your password.
+2. **After payment** you receive a private secure-delivery link (valid 72 hours).
+3. You submit delivery details on that protected page only.
+4. Details are encrypted, and the password is wiped after delivery.
 
 ## ✅ One Click Telegram Verify
 
-Link your store account with [@HUDAeSTORE_PaymentBot](https://t.me/HUDAeSTORE_PaymentBot) in one tap — order updates, tracking and support inside Telegram.
+Link your store account with Telegram in one click for faster order updates and support.
 
-## 🛡️ Safety & Trust — নিরাপত্তা ও আস্থা
+## 🧾 How Ordering Works
 
-- 🔒 No password before payment — secure post-payment info page
-- 🗑️ Account details auto-deleted after delivery
-- 🧾 Automatic payment verification with TrxID logs
-- 💬 Human support on WhatsApp and Telegram, every day
-- 🇧🇩 Bangladeshi store, since 2020
+| Step | What happens |
+|---|---|
+| 1 | Choose your pack on [hudaestore.top](https://hudaestore.top) |
+| 2 | Pay at checkout with local payment methods |
+| 3 | Open your secure delivery link and submit details |
+| 4 | Receive your top-up — fast and confirmed |
 
-Coins are delivered by logging into the player's account with permission. Coin balances are platform-locked (Android vs iOS).
+## 🏆 Why Players Choose Us
 
-## 💵 Payment Methods
-
-bKash · Nagad · Rocket · Upay · Tap · CellFin and **all other Bangladeshi mobile banking & bank providers** — auto-verified by HudaPay. Store wallet also accepted.
+- ⚡ Fast delivery during peak play hours — noon, evening and late night
+- 🔒 Password only after payment, on an encrypted page
+- 🇧🇩 Built for Bangladesh players, prices in taka
+- 💬 Real human support on WhatsApp and Telegram
 
 ## ❓ FAQ
 
-**Why is there no password field at checkout?** For your safety. Delivery details are collected only after payment, on a secured page.
+**Is my account safe?** Yes — delivery details are collected after payment on an encrypted page and wiped after delivery.
 
-**How do I track my order?** Website account page or Telegram bot.
+**Android or iOS coins?** Coin balances are platform-locked; choose your platform's pack.
 
-**Which platform coins do I need?** The platform you play on — Android and iOS balances are separate.
-
-## 📬 Support & Contact
-
-- 🌐 Website: https://hudaestore.top
-- 📧 Email: info@hudaestore.com
-- ✈️ Telegram: https://t.me/HUDAeSTORE_PaymentBot
-- 📍 Dhaka, Bangladesh (online only)
-
----
+**How fast is delivery?** Most orders are delivered quickly after payment confirmation.
 
 <div align="center">
 
-**HUDA e-STORE (.top) — Play More, Pay Less** · Secure Delivery · Telegram Verify · Auto Payment Verification
+### [🛒 Start Shopping — hudaestore.top](https://hudaestore.top)
+
+<sub>eFootball coins Bangladesh · promo coin price BD · Free Fire diamonds BD · PUBG UC Bangladesh · gaming top-up store</sub>
 
 </div>
