@@ -60,7 +60,7 @@ Coins are delivered by logging into the player's account with permission. Coin b
 
 ## 💵 Payment Methods
 
-bKash · Nagad · Rocket · Upay — auto-verified by HudaPay. Store wallet also accepted.
+bKash · Nagad · Rocket · Upay · Tap · CellFin and **all other Bangladeshi mobile banking & bank providers** — auto-verified by HudaPay. Store wallet also accepted.
 
 ## ❓ FAQ
 
